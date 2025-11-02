@@ -1,0 +1,202 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #121212;
+    color: #e0e0e0;
+    transition: background 0.3s, color 0.3s;
+    line-height: 1.8;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1f1f1f, #292929);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #a1c4fd;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #f72585;
+}
+
+/* Sections */
+section {
+    padding: 100px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: url('https://source.unsplash.com/1600x900/?galaxy,universe') center/cover;
+    color: #fff;
+    box-shadow: inset 0 0 50px rgba(0, 0, 0, 0.8);
+}
+
+/* Main Headings */
+h1, h2 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* About Section */
+.card {
+    background: rgba(30, 30, 30, 0.9);
+    padding: 50px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(247, 37, 133, 0.4);
+    max-width: 900px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* Skills Section */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.skill {
+    width: 100%;
+    max-width: 250px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 30px;
+    background: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px auto;
+    box-shadow: 0px 0px 10px #f72585;
+}
+
+.progress {
+    background: linear-gradient(to right, #f72585, #7209b7);
+    color: white;
+    text-align: center;
+    padding: 5px;
+    border-radius: 10px;
+    width: 0;
+    animation: fillProgress 2s forwards;
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.project {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(247, 37, 133, 0.5);
+    transition: transform 0.3s;
+}
+
+.project img {
+    width: 100%;
+    max-width: 320px;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.project:hover img {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 15px #da1d3c;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.project:hover .overlay {
+    opacity: 1;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 600px;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #f72585;
+    border-radius: 5px;
+    background: #222;
+    color: white;
+}
+
+button {
+    background: linear-gradient(45deg, #f72585, #7209b7);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+    background: #1e1e1e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
